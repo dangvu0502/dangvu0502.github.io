@@ -1,5 +1,41 @@
 [
   {
+    "repository": "dangvu0502/dangvu0502.github.io",
+    "pr_number": "4",
+    "link": "https://github.com/dangvu0502/dangvu0502.github.io/pull/4",
+    "title": "Story: rewrite as a short, connected journey",
+    "state": "closed",
+    "created_at": "2026-11-23T09:05:07Z",
+    "updated_at": "2026-11-23T09:05:12Z"
+  },
+  {
+    "repository": "dangvu0502/dangvu0502.github.io",
+    "pr_number": "3",
+    "link": "https://github.com/dangvu0502/dangvu0502.github.io/pull/3",
+    "title": "Story: drop exact dates and durations",
+    "state": "closed",
+    "created_at": "2026-11-23T08:03:02Z",
+    "updated_at": "2026-11-23T08:03:06Z"
+  },
+  {
+    "repository": "dangvu0502/dangvu0502.github.io",
+    "pr_number": "2",
+    "link": "https://github.com/dangvu0502/dangvu0502.github.io/pull/2",
+    "title": "Match work dates to the latest CV",
+    "state": "closed",
+    "created_at": "2026-11-23T07:59:34Z",
+    "updated_at": "2026-11-23T07:59:51Z"
+  },
+  {
+    "repository": "dangvu0502/dangvu0502.github.io",
+    "pr_number": "1",
+    "link": "https://github.com/dangvu0502/dangvu0502.github.io/pull/1",
+    "title": "Add Ahrefs site verification meta tag",
+    "state": "closed",
+    "created_at": "2026-11-23T07:59:31Z",
+    "updated_at": "2026-11-23T07:59:47Z"
+  },
+  {
     "repository": "ac-ecosystem/logto-ui",
     "pr_number": "1",
     "link": "https://github.com/ac-ecosystem/logto-ui/pull/1",
@@ -25,41 +61,5 @@
     "state": "open",
     "created_at": "2025-08-05T08:53:03Z",
     "updated_at": "2025-08-06T02:03:59Z"
-  },
-  {
-    "repository": "RabdeepKaur/RejectMe",
-    "pr_number": "2",
-    "link": "https://github.com/RabdeepKaur/RejectMe/pull/2",
-    "title": "refactor(email): migrate to WebLLM and clean up deprecated code",
-    "state": "closed",
-    "created_at": "2025-08-03T08:03:49Z",
-    "updated_at": "2025-08-15T14:45:12Z"
-  },
-  {
-    "repository": "dangvu0502/homework",
-    "pr_number": "6",
-    "link": "https://github.com/dangvu0502/homework/pull/6",
-    "title": "Implemented batch processing workflow for UI analysis:",
-    "state": "closed",
-    "created_at": "2025-07-23T10:31:16Z",
-    "updated_at": "2025-07-23T15:26:01Z"
-  },
-  {
-    "repository": "dangvu0502/homework",
-    "pr_number": "5",
-    "link": "https://github.com/dangvu0502/homework/pull/5",
-    "title": "Major UI improvements and refactoring",
-    "state": "closed",
-    "created_at": "2025-07-21T10:31:52Z",
-    "updated_at": "2025-07-21T13:46:37Z"
-  },
-  {
-    "repository": "dangvu0502/homework",
-    "pr_number": "4",
-    "link": "https://github.com/dangvu0502/homework/pull/4",
-    "title": "Implement multi-image annotation workflow and state management",
-    "state": "closed",
-    "created_at": "2025-07-21T07:49:36Z",
-    "updated_at": "2025-07-21T13:46:56Z"
   }
 ]
